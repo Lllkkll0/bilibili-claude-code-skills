@@ -1,0 +1,9 @@
+requests>=2.28.0
+httpx>=0.24.0
+beautifulsoup4>=4.9.0
+lxml>=4.9.0
+pyyaml>=6.0
+# 可选依赖
+# selenium>=4.0
+# playwright>=1.30
+# bilibili-api>=14.0
